@@ -1,9 +1,8 @@
 casino-dapp/truffle/build
 */build
 node_modules
-.env
-.vscode
 
 # ethers
 */artifacts
 */cache/
+config.bat
