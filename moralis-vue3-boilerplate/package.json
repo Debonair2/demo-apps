@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "serve": "vue-cli-service serve",
-    "build": "vue-cli-service build",
+    "build": "node init && vue-cli-service build",
     "lint": "vue-cli-service lint"
   },
   "dependencies": {
@@ -52,7 +52,7 @@
     "moralis",
     "vue3"
   ],
-  "author": "Laurynas Puodžius",
+  "author": "Laurynas Puod\u017eius",
   "license": "ISC",
   "bugs": {
     "url": "https://github.com/laurynas1337/vue3-moralis-starter/issues"
