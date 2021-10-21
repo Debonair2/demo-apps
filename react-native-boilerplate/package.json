@@ -67,7 +67,7 @@
     "typescript": "~4.0.0"
   },
   "scripts": {
-    "start": "react-native start",
+    "start": "node init && react-native start",
     "android": "node_modules/.bin/ts-node scripts/android",
     "ios": "node_modules/.bin/ts-node scripts/ios",
     "web": "node_modules/.bin/ts-node scripts/web",
